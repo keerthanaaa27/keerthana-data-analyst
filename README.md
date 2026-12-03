@@ -26,5 +26,5 @@ I'm an aspiring Data Analyst interested in transforming raw data into meaningful
 I'm looking for opportunities to apply my analytical skills, work on real-world datasets and grow as a Data Analyst.
 
 ### Connect With Me
-- LinkedIn: linkedin.com/in/keerthana-daliparthi
+- LinkedIn: - [Keerthana Daliparthi](https://www.linkedin.com/in/keerthana-daliparthi/)
 - Email: keerthanaaa54@gmail.com
