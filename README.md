@@ -2,7 +2,7 @@
 My Data Analytics Portfolio – Power BI, Excel, SQL and Data Visualization
 Hi, I'm Keerthana!
 
-Aspiring Data Analyst | Power BI | Excel | SQL
+### Aspiring Data Analyst | Power BI | Excel | SQL
 
 Welcome to my GitHub portfolio!
 
