@@ -20,7 +20,7 @@ I'm an aspiring Data Analyst interested in transforming raw data into meaningful
 ### My Projects
 - HR Recruitment Analytics Dashboard – Power BI
 - E-commerce Sales Analysis – Excel and Power BI
-- SQL Data Analysis – Coming Soon
+- SQL Data Analysis 
 
 ### Career Objective
 I'm looking for opportunities to apply my analytical skills, work on real-world datasets and grow as a Data Analyst.
